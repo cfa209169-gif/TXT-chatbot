@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --purple: #534AB7;
+  --purple-light: #EEEDFE;
+  --purple-mid: #7F77DD;
+  --green: #1D9E75;
+  --coral: #D85A30;
+  --blue: #185FA5;
+  --pink: #993556;
+  --bg: #F7F6FB;
+  --surface: #FFFFFF;
+  --border: rgba(0,0,0,0.09);
+  --text-primary: #1a1a2e;
+  --text-secondary: #6b6b8a;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+html, body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
